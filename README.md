@@ -1,0 +1,1 @@
+A "fantastic guide" likely refers to a guide for the character Mister Fantastic in the game Marvel Rivals, explaining how to play him effectively by detailing his abilities like his damage-absorbing/reflecting Reflexive Rubber and gap-closing Flexible Elongation
